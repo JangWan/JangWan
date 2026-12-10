@@ -1,0 +1,54 @@
+<svg width="860" height="176" viewBox="0 0 860 176" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="이장완 (JangWan Lee) — CTO · Head of R&amp;D · AI Systems Architect">
+  <defs>
+    <linearGradient id="stripeBar" x1="0" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A2540"/>
+      <stop offset="55%" stop-color="#635BFF"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="jwAvatar" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A2540"/>
+      <stop offset="100%" stop-color="#635BFF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card Frame -->
+  <rect x="0.5" y="0.5" width="859" height="175" rx="12" fill="#FFFFFF" stroke="#E3E8EE"/>
+  <!-- Top Stripe 4px Bar -->
+  <path d="M12 1 H848 A11 11 0 0 1 859 12 V5 H1 V12 A11 11 0 0 1 12 1 Z" fill="url(#stripeBar)"/>
+
+  <!-- JW Circle Avatar -->
+  <g transform="translate(32, 34)">
+    <rect width="60" height="60" rx="30" fill="url(#jwAvatar)"/>
+    <text x="30" y="37" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="21" font-weight="700">JW</text>
+  </g>
+
+  <!-- Main Identity -->
+  <text x="110" y="57" fill="#0A2540" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Malgun Gothic', sans-serif" font-size="25" font-weight="800" letter-spacing="-0.4">이장완</text>
+  <text x="192" y="56" fill="#635BFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700">JangWan Lee</text>
+
+  <text x="110" y="83" fill="#425466" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Malgun Gothic', sans-serif" font-size="14.5" font-weight="600">CTO · Head of R&amp;D · AI Systems Architect</text>
+  <text x="110" y="106" fill="#697386" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Malgun Gothic', sans-serif" font-size="13">23년 무중단 결제·인프라 내공 위에, 통제된 AI 에이전트 오케스트레이션 시스템을 설계합니다.</text>
+
+  <!-- Bottom Divider & Metric Pills -->
+  <line x1="32" y1="126" x2="828" y2="126" stroke="#E3E8EE"/>
+
+  <g transform="translate(32, 138)">
+    <rect width="142" height="24" rx="12" fill="#F6F9FC" stroke="#E3E8EE"/>
+    <text x="71" y="16" text-anchor="middle" fill="#0A2540" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">23+ YRS TRACK</text>
+  </g>
+
+  <g transform="translate(186, 138)">
+    <rect width="214" height="24" rx="12" fill="#F0F4FF" stroke="#D8DBFF"/>
+    <text x="107" y="16" text-anchor="middle" fill="#4B43D6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">15-ROLE AI ORCHESTRATION</text>
+  </g>
+
+  <g transform="translate(412, 138)">
+    <rect width="204" height="24" rx="12" fill="#EBF7FD" stroke="#BAE6FD"/>
+    <text x="102" y="16" text-anchor="middle" fill="#0284C7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">NCLOUD · AIR-GAPPED · K8S</text>
+  </g>
+
+  <g transform="translate(628, 138)">
+    <rect width="200" height="24" rx="12" fill="#F6F9FC" stroke="#E3E8EE"/>
+    <text x="100" y="16" text-anchor="middle" fill="#425466" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">n8n 43 · GCP · VERCEL 4</text>
+  </g>
+</svg>

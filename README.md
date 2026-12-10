@@ -1,15 +1,16 @@
-# 이장완 (Jang-wan Lee)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
+  <img alt="이장완 (JangWan Lee) — CTO · Head of R&D · AI Systems Architect" src="./assets/header-light.svg" width="100%">
+</picture>
 
-**CTO · Head of R&D · AI Systems Architect** — 23+ Years in High-Availability Payment/Infra & AI Agent Orchestration
-
-23년 무중단 결제·인프라 내공 위에 통제된 AI 시스템을 설계합니다. 조직의 병목·보안·클라우드 리스크를 표준 시스템과 AI 에이전트 오케스트레이션으로 해결합니다.
-
+> [!IMPORTANT]
 > **Full Portfolio (5대 대표 의사결정 사례 · 아키텍처 도식 · 입사 후 첫 90일 로드맵)**
 > 👉 **[https://jangwan.github.io](https://jangwan.github.io)**
 
 ---
 
-## Engineering Philosophy
+### Engineering Philosophy
 
 - **설계 · 검증 게이트 우선**: 요구사항·아키텍처·검증 게이트(`PROCEED`, `/api-verify`)를 통과하지 않은 코드는 프로덕션에 올리지 않습니다.
 - **오케스트레이션 · 전담 권한 분리**: 사람 조직이든 AI 에이전트 조직이든 역할·권한 분리와 원본 보호 안전장치가 출발점입니다.
@@ -17,18 +18,20 @@
 
 ---
 
-## 직접 배포·검증한 라이브 프로젝트 (Vercel 4종)
+### 직접 배포·검증한 라이브 프로젝트 (Vercel 4종)
 
 규칙(`AGENTS.md`, `CLAUDE.md`)을 먼저 세우고 결제·웹 보안 헤더·운영 모니터링까지 직접 끝까지 배포 검증한 프로젝트입니다.
 
-- **[Product Blog Posting AI](https://vs-pa8-04-product-blog-posting.vercel.app)** ([Repo](https://github.com/JangWan/vs-pa8-04_product-blog-posting)) — `CLAUDE.md` 설계 선행 + **Toss Payments 결제·구독(Phase 4~6)** 전 구간 직접 구현
-- **[Prompt Market](https://vb-pt2-ch5-prompmarket.vercel.app)** ([Repo](https://github.com/JangWan/vb-pt2-ch5-prompmarket)) — 멀티 AI 규칙 협업 + **웹 보안 헤더(CSP) · 트래픽 분석(GTM)** 적용
-- **[SuperNext](https://vb-pa8-02-supernext.vercel.app)** ([Repo](https://github.com/JangWan/vb-pa8-02-supernext)) — **Neon Serverless Postgres · Clerk 인증** 통합 + **시스템 정보 대시보드** 구현
-- **[Meeting AI](https://vb-ch4-03-meeting-ai.vercel.app)** ([Repo](https://github.com/JangWan/vb-ch4-03-meeting-ai)) — `AGENTS.md` 규칙 선행 + **헤더 빌드 시간 표시(배포 추적성)** 구현
+| 프로젝트 | 시니어 검증 포인트 | 링크 |
+| :--- | :--- | :--- |
+| **Product Blog Posting AI** | `CLAUDE.md` 설계 선행 + **Toss Payments 결제·구독(Phase 4~6)** 전 구간 직접 구현 | [Live](https://vs-pa8-04-product-blog-posting.vercel.app) · [Repo](https://github.com/JangWan/vs-pa8-04_product-blog-posting) |
+| **Prompt Market** | 멀티 AI 규칙 협업 + **웹 보안 헤더(CSP) · 트래픽 분석(GTM)** 기본 적용 | [Live](https://vb-pt2-ch5-prompmarket.vercel.app) · [Repo](https://github.com/JangWan/vb-pt2-ch5-prompmarket) |
+| **SuperNext** | **Neon Serverless Postgres · Clerk 인증** 통합 + **시스템 정보 대시보드** 구현 | [Live](https://vb-pa8-02-supernext.vercel.app) · [Repo](https://github.com/JangWan/vb-pa8-02-supernext) |
+| **Meeting AI** | `AGENTS.md` 규칙 선행 + **헤더 빌드 시간 표시(배포 추적성)** 구현 | [Live](https://vb-ch4-03-meeting-ai.vercel.app) · [Repo](https://github.com/JangWan/vb-ch4-03-meeting-ai) |
 
 ---
 
-## Core Focus
+### Core Focus
 
 - **AI 에이전트 오케스트레이션 · 업무 자동화**: 15역할 AI 에이전트 분리·검증 체계(4개월 변경 505건·문서 540건 표준화, 보안 사고 0건), GCP 자체 호스팅 n8n(43개 워크플로우) & FastAPI/Docker API 표준 플랫폼
 - **멀티클라우드 · 폐쇄망 인프라 · 보안**: NCloud·AWS·대기업/공공 폐쇄망 온프레미스(배포 17대·도메인 74개·진단 41항목), ISMS·ISO27001, Kubernetes GPU 스케줄링(Kueue·Volcano·Kubeflow)
