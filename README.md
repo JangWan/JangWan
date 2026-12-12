@@ -24,10 +24,10 @@
 
 | 프로젝트 | 시니어 검증 포인트 | 링크 |
 | :--- | :--- | :--- |
-| **Product Blog Posting AI** | `CLAUDE.md` 설계 선행 + **Toss Payments 결제·구독(Phase 4~6)** 전 구간 직접 구현 | [Live](https://vs-pa8-04-product-blog-posting.vercel.app) · [Repo](https://github.com/JangWan/vs-pa8-04_product-blog-posting) |
-| **Prompt Market** | 멀티 AI 규칙 협업 + **웹 보안 헤더(CSP) · 트래픽 분석(GTM)** 기본 적용 | [Live](https://vb-pt2-ch5-prompmarket.vercel.app) · [Repo](https://github.com/JangWan/vb-pt2-ch5-prompmarket) |
-| **SuperNext** | **Neon Serverless Postgres · Clerk 인증** 통합 + **시스템 정보 대시보드** 구현 | [Live](https://vb-pa8-02-supernext.vercel.app) · [Repo](https://github.com/JangWan/vb-pa8-02-supernext) |
-| **Meeting AI** | `AGENTS.md` 규칙 선행 + **헤더 빌드 시간 표시(배포 추적성)** 구현 | [Live](https://vb-ch4-03-meeting-ai.vercel.app) · [Repo](https://github.com/JangWan/vb-ch4-03-meeting-ai) |
+| **IndiePost AI (Product Blog Posting)** | **Toss 빌링키 `AES-256-GCM` 암호화 · 정기결제/환불/연체 유예 · 14개 결제 테이블 · 웹훅 멱등성** 구현 | [Live](https://vs-pa8-04-product-blog-posting.vercel.app) · [Repo](https://github.com/JangWan/vs-pa8-04_product-blog-posting) |
+| **Prompt Market** | **11단계 결제 상태 머신 · DB 금액 교차 검증 · 요청별 동적 `nonce` CSP · 이중 RBAC** 구현 | [Live](https://vb-pt2-ch5-prompmarket.vercel.app) · [Repo](https://github.com/JangWan/vb-pt2-ch5-prompmarket) |
+| **SuperNext** | **무코드 멀티 DB(Supabase↔Neon) 전환 · PostgreSQL 카탈로그 8종 병렬 진단 대시보드** 구현 | [Live](https://vb-pa8-02-supernext.vercel.app) · [Repo](https://github.com/JangWan/vb-pa8-02-supernext) |
+| **Meeting AI** | **AssemblyAI STT → Gemini 2.5 Flash 서버 프록시 · 배포 버전(KST 빌드 타임) 추적** 구현 | [Live](https://vb-ch4-03-meeting-ai.vercel.app) · [Repo](https://github.com/JangWan/vb-ch4-03-meeting-ai) |
 
 ---
 
